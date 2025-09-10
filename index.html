@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIÊU NHÂN LẬP TRÌNH WEB - CẤP 2 & CẤP 3</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header với hình nền */
+        .hero-section {
+            background-image: url('./assets/img/snlt.png');
+            height: 500px;
+            position: relative;
+            padding: 0 50px;
+        }
+
+        /* Overlay để làm tối hình nền */
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        /* Nội dung hero */
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            max-width: 800px;
+        }
+
+        .hero-title {
+            font-size: 48px;
+            font-weight: bold;
+            margin: 0 0 20px 0;
+        }
+
+        .breadcrumb {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .hero-description {
+            font-size: 18px;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+
+        /* Phần mô tả khóa học */
+        .course-description {
+            padding: 50px;
+            background: #f8f9fa;
+        }
+
+        .section-title {
+            color: #4CAF50;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section với hình nền -->
+    <div class="hero-section">
+        <div class="hero-content">
+            <div class="breadcrumb">Trang chủ / Khóa học / SIÊU NHÂN LẬP TRÌNH WEB - CẤP 2 & CẤP 3</div>
+            <h1 class="hero-title">SIÊU NHÂN LẬP TRÌNH WEB – CẤP 2 & CẤP 3</h1>
+            <p class="hero-description">
+                Phát triển tư duy ứng dụng, sáng tạo cá tính và nuôi dưỡng tinh thần doanh nhân công nghệ trong thời đại 4.0;<br>
+                Theo chuẩn kiến thức Khoa học máy tính CSTA cho K12 của Mỹ
+            </p>
+        </div>
+    </div>
+    <!-- Phần mô tả khóa học -->
+    <div class="course-description">
+        <h2 class="section-title">MÔ TẢ KHÓA HỌC</h2>
+        <p>Học sinh sẽ tiếp cận với hoạt động phát triển sản phẩm và ứng dụng công nghệ vào thực tế, ngoài ra học sinh còn được mở rộng các kiến thức liên quan tới khoa học máy tính, bảo mật và hack với đẳng cấp ngày càng trở nên quan trọng hơn trong thế giới công nghệ.</p>
+        
+        <p>Python là ngôn ngữ lập trình hướng đối tượng, cấp cao, mạnh mẽ, được sử dụng bởi các công ty công nghệ khổng lồ như Google, Dropbox, Instagram, Quora,... nhưng lại vô cùng dễ học. Với cú pháp rất đơn giản, rõ ràng, nó dễ đọc và viết hơn rất nhiều khi so sánh với những ngôn ngữ lập trình khác như Java, C++, Python đang là xu hướng ngôn ngữ lập trình hàng đầu cho những người mới là</p>
+    </div>
+</body>
+</html>
